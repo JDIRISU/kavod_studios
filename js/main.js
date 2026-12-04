@@ -1,4 +1,4 @@
-const CFG={email:"imunwedadirisu@yahoo.com"};
+const CFG={email:"hello@kavodstudios.com"};
 const $=s=>document.querySelector(s);
 $("#em").textContent=CFG.email;$("#em").href="mailto:"+CFG.email;
 $("#em2").href="mailto:"+CFG.email;$("#ac").onload=()=>{$("#ld").style.display="none"};
